@@ -47,6 +47,9 @@
   --game-solitaire: #2fa36b;
   --game-ulti: #c8553d;
   --game-snapszer: #b0703a;
+  --game-dama: #c08a5a;
+  --game-sudoku: #6f8fe0;
+  --game-nonogram: #8fae4a;
 
   /* Tetromino palette (matches Tetris logic/constants.ts) */
   --tetro-I: #31c7ef;
@@ -101,6 +104,9 @@
   --game-solitaire: #1f7a4f;
   --game-ulti: #9c3b27;
   --game-snapszer: #8a5428;
+  --game-dama: #8a5a30;
+  --game-sudoku: #3d5bb0;
+  --game-nonogram: #5a7a20;
   --shadow-sm: 0 2px 8px rgba(15, 16, 22, 0.06);
   --shadow-md: 0 8px 24px rgba(15, 16, 22, 0.1);
   --shadow-lg: 0 18px 48px rgba(15, 16, 22, 0.14);

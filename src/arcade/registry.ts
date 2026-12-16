@@ -225,6 +225,45 @@ const GAMES: readonly Omit<ArcadeGameInfo, 'tagline'>[] = [
     },
     colorVar: '--game-snapszer',
   },
+  {
+    id: 'dama',
+    name: 'Checkers',
+    names: { hu: 'Dáma', de: 'Dame' },
+    repo: 'https://github.com/ZoliQua/Checkers-Game',
+    tag: 'Strategy',
+    taglines: {
+      en: 'Hungarian 8×8 and International 10×10 draughts against an α-β AI or a friend.',
+      hu: 'Magyar 8×8-as és nemzetközi 10×10-es dáma α-β gépi ellenfél vagy barát ellen.',
+      de: 'Ungarisches 8×8- und internationales 10×10-Dame gegen eine α-β-KI oder einen Freund.',
+    },
+    colorVar: '--game-dama',
+  },
+  {
+    id: 'sudoku',
+    name: 'Sudoku',
+    names: { hu: 'Szudoku' },
+    repo: 'https://github.com/ZoliQua/Sudoku-Game',
+    tag: 'Logic',
+    taglines: {
+      en: 'Freshly generated puzzles in four difficulties, with pencil marks.',
+      hu: 'Frissen generált rejtvények négy nehézségi szinten, ceruzajegyzetekkel.',
+      de: 'Frisch erzeugte Rätsel in vier Schwierigkeitsstufen, mit Bleistiftnotizen.',
+    },
+    colorVar: '--game-sudoku',
+  },
+  {
+    id: 'nonogram',
+    name: 'Nonogram',
+    names: { de: 'Nonogramm' },
+    repo: 'https://github.com/ZoliQua/Nonogram-Game',
+    tag: 'Logic',
+    taglines: {
+      en: 'Picture logic puzzles in three sizes: fill the grid from the number clues.',
+      hu: 'Képrejtvények három méretben: töltsd ki a rácsot a számokból.',
+      de: 'Bilderrätsel in drei Größen: Fülle das Raster anhand der Zahlenhinweise.',
+    },
+    colorVar: '--game-nonogram',
+  },
 ];
 
 export const ARCADE_GAMES: readonly ArcadeGameInfo[] = GAMES.map((g) => ({ ...g, tagline: g.taglines.en }));
