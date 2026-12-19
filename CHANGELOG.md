@@ -6,6 +6,14 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.2.1] — 2026-12-19
+
+### Changed
+
+- Vendored kit (`src/arcade/`) updated: the registry knows the three new arcade games, Checkers (Dáma), Sudoku and Nonogram,
+  with their accent colours.
+- README (English, German, Hungarian): the Zoltan's Arcade family table lists all eighteen games.
+
 ## [1.2.0] — 2026-11-14
 
 ### Added
