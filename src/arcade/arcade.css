@@ -50,6 +50,9 @@
   --game-dama: #c08a5a;
   --game-sudoku: #6f8fe0;
   --game-nonogram: #8fae4a;
+  --game-reversi: #3fae8a;
+  --game-mahjong: #d0a040;
+  --game-wordguess: #c070c0;
 
   /* Tetromino palette (matches Tetris logic/constants.ts) */
   --tetro-I: #31c7ef;
@@ -107,6 +110,9 @@
   --game-dama: #8a5a30;
   --game-sudoku: #3d5bb0;
   --game-nonogram: #5a7a20;
+  --game-reversi: #1f7a5c;
+  --game-mahjong: #8a6410;
+  --game-wordguess: #8a3a8a;
   --shadow-sm: 0 2px 8px rgba(15, 16, 22, 0.06);
   --shadow-md: 0 8px 24px rgba(15, 16, 22, 0.1);
   --shadow-lg: 0 18px 48px rgba(15, 16, 22, 0.14);

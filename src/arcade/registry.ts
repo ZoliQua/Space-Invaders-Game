@@ -264,6 +264,45 @@ const GAMES: readonly Omit<ArcadeGameInfo, 'tagline'>[] = [
     },
     colorVar: '--game-nonogram',
   },
+  {
+    id: 'reversi',
+    name: 'Reversi',
+    names: {},
+    repo: 'https://github.com/ZoliQua/Reversi-Game',
+    tag: 'Strategy',
+    taglines: {
+      en: 'Flip the board your way: outplay a deep-thinking α-β AI or a friend.',
+      hu: 'Fordítsd a táblát a saját színedre: győzd le a mélyen számoló α-β MI-t vagy egy barátot.',
+      de: 'Färbe das Brett in deinen Farben: Schlage eine tief rechnende α-β-KI oder einen Freund.',
+    },
+    colorVar: '--game-reversi',
+  },
+  {
+    id: 'mahjong',
+    name: 'Mahjong Solitaire',
+    names: { hu: 'Mahjong pasziánsz', de: 'Mahjong-Solitär' },
+    repo: 'https://github.com/ZoliQua/Mahjong-Solitaire-Game',
+    tag: 'Puzzle',
+    taglines: {
+      en: 'Match free tile pairs and clear the stack on five layouts.',
+      hu: 'Párosítsd a szabad lapokat, és bontsd le a tornyot öt elrendezésben.',
+      de: 'Finde freie Steinpaare und räume den Stapel auf fünf Layouts ab.',
+    },
+    colorVar: '--game-mahjong',
+  },
+  {
+    id: 'wordguess',
+    name: 'Word Guess',
+    names: { hu: 'Szókitaláló', de: 'Worträtsel' },
+    repo: 'https://github.com/ZoliQua/Word-Guess-Game',
+    tag: 'Word',
+    taglines: {
+      en: 'Guess the five-letter word in six tries, in English, Hungarian or German.',
+      hu: 'Találd ki az ötbetűs szót hat próbából, angolul, magyarul vagy németül.',
+      de: 'Errate das Fünf-Buchstaben-Wort in sechs Versuchen, auf Englisch, Ungarisch oder Deutsch.',
+    },
+    colorVar: '--game-wordguess',
+  },
 ];
 
 export const ARCADE_GAMES: readonly ArcadeGameInfo[] = GAMES.map((g) => ({ ...g, tagline: g.taglines.en }));
