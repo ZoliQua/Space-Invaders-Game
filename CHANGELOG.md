@@ -6,6 +6,14 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.2.2] — 2026-12-26
+
+### Changed
+
+- Vendored kit (`src/arcade/`) updated: the registry knows the three new arcade games, Reversi, Mahjong solitaire and Word guess,
+  with their accent colours.
+- README (English, German, Hungarian): the Zoltan's Arcade family table lists all twenty-one games.
+
 ## [1.2.1] — 2026-12-19
 
 ### Changed
