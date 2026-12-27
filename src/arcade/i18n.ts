@@ -221,7 +221,7 @@ export const KIT_MESSAGES: Messages<KitMessageKey> = {
     statusPaused: 'Pausiert',
     statusGameOver: 'Spiel vorbei',
     score: 'Punkte',
-    best: 'Bestwert',
+    best: 'Rekord',
     time: 'Zeit',
     plays: 'Spiele',
     level: 'Level',
