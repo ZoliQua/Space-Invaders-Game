@@ -303,6 +303,45 @@ const GAMES: readonly Omit<ArcadeGameInfo, 'tagline'>[] = [
     },
     colorVar: '--game-wordguess',
   },
+  {
+    id: 'mill',
+    name: 'Mill',
+    names: { hu: 'Malom', de: 'Mühle' },
+    repo: 'https://github.com/ZoliQua/Mill-Game',
+    tag: 'Strategy',
+    taglines: {
+      en: 'Place and slide your stones, form mills and capture your rival’s pieces.',
+      hu: 'Rakd le és told a köveidet, alkoss malmot, és vedd le az ellenfél bábuit.',
+      de: 'Setze und schiebe deine Steine, bilde Mühlen und schlage gegnerische Steine.',
+    },
+    colorVar: '--game-mill',
+  },
+  {
+    id: 'dicepoker',
+    name: 'Dice Poker',
+    names: { hu: 'Kockapóker', de: 'Würfelpoker' },
+    repo: 'https://github.com/ZoliQua/Dice-Poker-Game',
+    tag: 'Dice',
+    taglines: {
+      en: 'Five dice, three rolls, thirteen rows: fill the score sheet with the best hands.',
+      hu: 'Öt kocka, három dobás, tizenhárom sor: töltsd ki a pontlapot a legjobb kombinációkkal.',
+      de: 'Fünf Würfel, drei Würfe, dreizehn Zeilen: Fülle den Block mit den besten Kombinationen.',
+    },
+    colorVar: '--game-dicepoker',
+  },
+  {
+    id: 'missiledefense',
+    name: 'Missile Defence',
+    names: { hu: 'Rakétavédelem', de: 'Raketenabwehr' },
+    repo: 'https://github.com/ZoliQua/Missile-Defense-Game',
+    tag: 'Shooter',
+    taglines: {
+      en: 'Shoot down falling missiles and protect your six cities.',
+      hu: 'Lődd le a hulló rakétákat, és védd meg a hat városodat.',
+      de: 'Schieße fallende Raketen ab und beschütze deine sechs Städte.',
+    },
+    colorVar: '--game-missiledefense',
+  },
 ];
 
 export const ARCADE_GAMES: readonly ArcadeGameInfo[] = GAMES.map((g) => ({ ...g, tagline: g.taglines.en }));

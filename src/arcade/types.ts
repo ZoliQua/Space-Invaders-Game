@@ -10,7 +10,8 @@ export type ArcadeGameId = 'tetris' | 'snake' | '2048' | 'pacman' | 'gomoku' | '
   | 'breakout' | 'invaders' | 'connect4' | 'nutsort' | 'holdem'
   | 'minesweeper' | 'solitaire' | 'ulti' | 'snapszer'
   | 'dama' | 'sudoku' | 'nonogram'
-  | 'reversi' | 'mahjong' | 'wordguess';
+  | 'reversi' | 'mahjong' | 'wordguess'
+  | 'mill' | 'dicepoker' | 'missiledefense';
 
 /** Lifecycle every game maps its own state machine onto. */
 export type ArcadeStatus = 'idle' | 'running' | 'paused' | 'gameOver';
