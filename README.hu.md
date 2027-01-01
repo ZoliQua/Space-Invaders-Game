@@ -3,7 +3,7 @@
 [English](README.md) · [Deutsch](README.de.md) · **Magyar**
 
 Hűséges, típusbiztos Space Invaders **React 18**, **Vite** és **TypeScript** alapokon – pixelgrafikás `<canvas>` pálya, amelyet tiszta, fix időlépésű motor hajt, játékkeretrendszer nélkül.
-Önállóan fut, **és** a **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)** huszonegy játékának egyike – [játssz vele a portálon](https://dulzoltan.hu/arcade/#/play/invaders).
+Önállóan fut, **és** a **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)** huszonégy játékának egyike – [játssz vele a portálon](https://dulzoltan.hu/arcade/#/play/invaders).
 
 [![CI](https://github.com/ZoliQua/Space-Invaders-Game/actions/workflows/ci.yml/badge.svg)](https://github.com/ZoliQua/Space-Invaders-Game/actions/workflows/ci.yml)
 ![license](https://img.shields.io/badge/license-MIT-green)
@@ -57,6 +57,9 @@ Minden játék önálló repó, amely a portálba is bekapcsolódik. Közös a d
 | 🌓 Reversi | [Reversi-Game](https://github.com/ZoliQua/Reversi-Game) | Stratégia |
 | 🀫 Mahjong pasziánsz | [Mahjong-Solitaire-Game](https://github.com/ZoliQua/Mahjong-Solitaire-Game) | Logikai |
 | 🔤 Szókitaláló | [Word-Guess-Game](https://github.com/ZoliQua/Word-Guess-Game) | Szójáték |
+| ⭕ Malom | [Mill-Game](https://github.com/ZoliQua/Mill-Game) | Stratégia |
+| 🎲 Kockapóker | [Dice-Poker-Game](https://github.com/ZoliQua/Dice-Poker-Game) | Kocka |
+| 🚀 Rakétavédelem | [Missile-Defense-Game](https://github.com/ZoliQua/Missile-Defense-Game) | Lövöldözős |
 
 ## ✨ Funkciók
 
